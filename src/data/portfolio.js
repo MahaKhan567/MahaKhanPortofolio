@@ -85,24 +85,8 @@ export const portfolio = {
       ],
       images: [
         {
-          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM (1).jpeg',
-          alt: 'SubFlow subscription plans',
-        },
-        {
-          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM (2).jpeg',
-          alt: 'SubFlow recommendations',
-        },
-        {
-          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM.jpeg',
-          alt: 'SubFlow dashboard',
-        },
-        {
           src: '/images/WhatsApp Image 2026-12-24 at 10.52.39 AM (1).jpeg',
-          alt: 'SubFlow products',
-        },
-        {
-          src: '/images/WhatsApp Image 2026-12-24 at 10.52.39 AM.jpeg',
-          alt: 'SubFlow sign-in',
+          alt: 'SubFlow subscription plans',
         },
         {
           src: '/images/WhatsApp Image 2026-12-24 at 10.52.40 AM (1).jpeg',
@@ -290,6 +274,22 @@ export const portfolio = {
         {
           src: '/images/WhatsApp Image 2026-12-24 at 10.52.37 AM.jpeg',
           alt: 'Library member dashboard',
+        },
+        {
+          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM (1).jpeg',
+          alt: 'Library authors workspace',
+        },
+        {
+          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM (2).jpeg',
+          alt: 'Library categories',
+        },
+        {
+          src: '/images/WhatsApp Image 2026-12-24 at 10.52.38 AM.jpeg',
+          alt: 'Library books workspace',
+        },
+        {
+          src: '/images/WhatsApp Image 2026-12-24 at 10.52.39 AM.jpeg',
+          alt: 'Library recommendations',
         },
       ],
     },
