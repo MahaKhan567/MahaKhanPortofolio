@@ -29,7 +29,7 @@ export default function App() {
   }, [])
 
   return (
-    <div className="min-h-screen overflow-hidden bg-ink text-paper">
+    <div className="min-h-screen overflow-hidden bg-ink pb-24 text-paper lg:pb-0">
       <Navbar activeSection={activeSection} />
       <main>
         <Hero />

@@ -26,6 +26,23 @@ function ProjectVisual({ project }) {
     )
   }
 
+  if (project.id === 'smartswap') {
+    return (
+      <div className="relative grid h-full min-h-[19rem] place-items-center overflow-hidden bg-[#101512]">
+        <div className="absolute inset-0 opacity-30 phone-grid" />
+        <div className="relative aspect-[9/20] h-[17rem] overflow-hidden rounded-[2rem] border-2 border-mint/35 bg-ink p-1.5 shadow-2xl">
+          <img
+            src={project.images[0].src}
+            alt={project.images[0].alt}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full rounded-[1.55rem] bg-white object-cover"
+          />
+        </div>
+      </div>
+    )
+  }
+
   return (
     <img
       src={project.images[0].src}
@@ -135,7 +152,7 @@ export default function Projects() {
                 ref={closeRef}
                 type="button"
                 onClick={() => setSelected(null)}
-                className="absolute right-5 top-5 z-10 grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-ink/80 text-white backdrop-blur-xl"
+                className="fixed right-5 top-5 z-10 grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-ink/80 text-white backdrop-blur-xl"
                 aria-label="Close project details"
               >
                 <X size={20} />
@@ -160,7 +177,13 @@ export default function Projects() {
                     ))}
                   </div>
                 </div>
-                <div className="grid content-start gap-3 bg-white/[0.025] p-4 md:p-6 lg:overflow-y-auto">
+                <div
+                  className={`grid content-start gap-3 bg-white/[0.025] p-4 md:p-6 lg:overflow-y-auto ${
+                    selected.id === 'smartswap'
+                      ? 'grid-cols-3 sm:grid-cols-4 xl:grid-cols-5'
+                      : 'grid-cols-1'
+                  }`}
+                >
                   {selected.images.length > 0 ? (
                     selected.images.map((image) => (
                       <img
@@ -169,7 +192,11 @@ export default function Projects() {
                         alt={image.alt}
                         loading="lazy"
                         decoding="async"
-                        className="aspect-[16/9] w-full rounded-xl border border-white/10 bg-white object-contain p-1"
+                        className={`w-full rounded-xl border border-white/10 bg-white ${
+                          selected.id === 'smartswap'
+                            ? 'aspect-[9/20] object-cover'
+                            : 'aspect-[16/9] object-contain p-1'
+                        }`}
                       />
                     ))
                   ) : (

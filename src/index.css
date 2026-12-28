@@ -170,6 +170,10 @@ textarea:focus-visible {
   background-size: 24px 24px;
 }
 
+.mobile-bottom-nav {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

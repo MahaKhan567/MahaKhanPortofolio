@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Download, Menu, X } from 'lucide-react'
+import { Download, FolderKanban, Home, Mail, Menu, UserRound, Wrench, X } from 'lucide-react'
 
 const links = [
   ['home', 'Home'],
@@ -8,6 +8,14 @@ const links = [
   ['projects', 'Projects'],
   ['experience', 'Experience'],
   ['contact', 'Contact'],
+]
+
+const mobileLinks = [
+  ['home', 'Home', Home],
+  ['about', 'About', UserRound],
+  ['skills', 'Skills', Wrench],
+  ['projects', 'Projects', FolderKanban],
+  ['contact', 'Contact', Mail],
 ]
 
 export default function Navbar({ activeSection }) {
@@ -90,6 +98,28 @@ export default function Navbar({ activeSection }) {
           </a>
         </div>
       </div>
+
+      <nav
+        className="mobile-bottom-nav fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-white/10 bg-ink/95 px-2 pt-2 backdrop-blur-xl lg:hidden"
+        aria-label="Mobile primary"
+      >
+        {mobileLinks.map(([id, label, Icon]) => {
+          const active = activeSection === id
+          return (
+            <a
+              key={id}
+              href={`#${id}`}
+              className={`flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[10px] transition-colors ${
+                active ? 'bg-mint/10 text-mint' : 'text-white/45'
+              }`}
+              aria-current={active ? 'page' : undefined}
+            >
+              <Icon size={19} strokeWidth={active ? 2.4 : 2} />
+              <span>{label}</span>
+            </a>
+          )
+        })}
+      </nav>
     </header>
   )
 }
