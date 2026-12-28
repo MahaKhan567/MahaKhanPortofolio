@@ -308,7 +308,52 @@ export const portfolio = {
         'Subject-based learner matching',
         'Teach-and-learn exchange workflow',
       ],
-      images: [],
+      images: [
+        {
+          src: '/images/s.jpeg',
+          alt: 'SmartSwap splash screen',
+        },
+        {
+          src: '/images/d.jpeg',
+          alt: 'SmartSwap dashboard',
+        },
+        {
+          src: '/images/d (2).jpeg',
+          alt: 'SmartSwap teaching and learning session cards',
+        },
+        {
+          src: '/images/c.jpeg',
+          alt: 'SmartSwap session management options',
+        },
+        {
+          src: '/images/q.jpeg',
+          alt: 'SmartSwap booked teaching sessions',
+        },
+        {
+          src: '/images/v.jpeg',
+          alt: 'SmartSwap booked session details',
+        },
+        {
+          src: '/images/e.jpeg',
+          alt: 'SmartSwap profile reviews',
+        },
+        {
+          src: '/images/r.jpeg',
+          alt: 'SmartSwap five-star profile reviews',
+        },
+        {
+          src: '/images/f.jpeg',
+          alt: 'SmartSwap uploaded biology notes',
+        },
+        {
+          src: '/images/sub.jpeg',
+          alt: 'SmartSwap quiz subject selection',
+        },
+        {
+          src: '/images/x.jpeg',
+          alt: 'SmartSwap generate notes screen',
+        },
+      ],
     },
   ],
   languages: [
